@@ -1,69 +1,77 @@
-# React + TypeScript + Vite
+Sneha Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS.
+The site is designed to be fast, responsive, and simple to maintain while showcasing my work, education, and career journey.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Responsive layout that works across devices
 
-## Expanding the ESLint configuration
+Light/Dark mode toggle with saved preference
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Sections for About, Education, Career Timeline, Projects, and Contact
 
-```js
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Interactive animations and UI elements for a modern feel
 
-      // Remove tseslint.configs.recommended and replace with this
-      ...tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      ...tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      ...tseslint.configs.stylisticTypeChecked,
+Resume download/view option
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+Project Setup
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Clone the repository:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+git clone https://github.com/<your-username>/sneha-portfolio.git
+cd sneha-portfolio
 
-export default tseslint.config([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+
+Install dependencies:
+
+npm install
+
+
+Run in development mode:
+
+npm run dev
+
+
+Build for production:
+
+npm run build
+
+
+Preview the production build:
+
+npm run preview
+
+Tech Stack
+
+React + TypeScript – component-based UI
+
+Vite – fast build tool and dev server
+
+Tailwind CSS – utility-first styling
+
+React Context – theme management
+
+File Structure
+├── public/              # static files (resume, images, favicon)
+├── src/
+│   ├── components/      # About, Hero, Projects, Contact, etc.
+│   ├── contexts/        # Theme context
+│   ├── App.tsx          # root component
+│   └── main.tsx         # entry point
+├── index.html
+├── package.json
+└── vite.config.ts
+
+Deployment
+
+The site is optimized for deployment on Vercel but can be hosted on any static hosting service.
+
+Live Demo
+
+👉 Sneha Portfolio
+
+License
+
+This project is open-source and available under the MIT License
+.
