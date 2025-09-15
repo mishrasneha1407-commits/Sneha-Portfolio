@@ -69,7 +69,8 @@ The site is optimized for deployment on Vercel but can be hosted on any static h
 
 Live Demo
 
-👉 Sneha Portfolio
+👉 Sneha Portfolio https://sneha-portfolio-ten.vercel.app/
+
 
 License
 
